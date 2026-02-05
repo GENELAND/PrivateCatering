@@ -1,0 +1,351 @@
+/* =====================
+   GLOBAL RESET
+===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #ffffff;
+  color: #222;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* =====================
+   BANNER / HERO
+===================== */
+.banner {
+  position: relative;
+  min-height: 100vh;
+  background: #000;
+  overflow: hidden;
+}
+
+.banner-image {
+  position: absolute;
+  inset: 0;
+  background: url("banner.jpg") center/cover no-repeat;
+  filter: brightness(0.55);
+}
+
+.navbar {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  padding: 24px;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: opacity 0.3s;
+}
+
+.navbar a:hover {
+  opacity: 0.7;
+}
+
+.banner-text {
+  position: relative;
+  z-index: 10;
+  height: calc(100vh - 80px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+  color: #fff;
+}
+
+.banner-text h1 {
+  font-size: clamp(32px, 5vw, 64px);
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.banner-text p {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+.banner-text .instagram {
+  margin-top: 8px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.banner-text button {
+  margin-top: 28px;
+  padding: 14px 36px;
+  border-radius: 40px;
+  border: none;
+  background: #ffffff;
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.banner-text button:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* =====================
+   CHEF SECTION
+===================== */
+.chef-section {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  padding: 80px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.chef-text {
+  font-size: 15px;
+}
+
+.chat-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 28px;
+  border-radius: 30px;
+  background: #000;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* =====================
+   EXPERIENCE GALLERY
+===================== */
+.exp-gallery-intro {
+  padding: 80px 20px;
+  background: #f7f7f7;
+  text-align: center;
+}
+
+.prodbanner h1 {
+  font-size: clamp(26px, 4vw, 42px);
+  margin-bottom: 16px;
+}
+
+.exp-gallery-intro p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 15px;
+  opacity: 0.85;
+}
+
+.exp-slider {
+  margin-top: 40px;
+  position: relative;
+  max-width: 900px;
+  margin-inline: auto;
+}
+
+.exp-viewport {
+  overflow: hidden;
+}
+
+.exp-track {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.exp-track img {
+  min-width: 100%;
+  border-radius: 12px;
+}
+
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  border: none;
+  font-size: 22px;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+.slider-btn.left { left: 10px; }
+.slider-btn.right { right: 10px; }
+
+/* =====================
+   MENU SECTION
+===================== */
+.menu {
+  padding: 80px 20px;
+}
+
+#products {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.menu-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.menu-row.reverse {
+  direction: rtl;
+}
+
+.menu-row.reverse * {
+  direction: ltr;
+}
+
+.menu-image img {
+  border-radius: 12px;
+}
+
+.menu-info h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.menu-desc {
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+.menu-price {
+  font-weight: 600;
+  font-size: 18px;
+  margin-top: 12px;
+}
+
+/* =====================
+   FOOTER
+===================== */
+.contact-section {
+  background: #111;
+  color: #fff;
+  padding: 60px 20px 20px;
+}
+
+.contact-container {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  gap: 40px;
+}
+
+.contact-container a {
+  color: #fff;
+  text-decoration: none;
+  opacity: 0.85;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.1);
+  margin-top: 40px;
+  padding-top: 20px;
+  text-align: center;
+  font-size: 13px;
+}
+
+/* =====================
+   CONTACT POPUP
+===================== */
+.contact-popup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.contact-popup-content {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 320px;
+  width: 90%;
+  position: relative;
+}
+
+.close-popup {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.halal-logo {
+  width: 60px;
+  margin-bottom: 12px;
+  opacity: 0.9;
+}
+
+.banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      circle at top,
+      rgba(255,255,255,0.08),
+      rgba(0,0,0,0.8)
+    );
+}
+
+
+@media (min-width: 768px) {
+
+  .chef-section {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .menu-row {
+    grid-template-columns: 1fr 1fr 160px;
+  }
+
+  .contact-container {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .halal-logo {
+    width: 70px;
+  }
+
+    .navbar {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 32px 60px;
+    justify-content: space-between;
+  }
+
+
+}

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page Produk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="banner">
+    <div class="banner-image"></div>
+      <div class="navbar">
+        <a href="about.html">About Us</a>
+        <a href="#menu">Our Menu</a>
+        <a href="#" id="contactBtn">Contact</a>
+      </div>
+      <div class="banner-text">
+        <h1>Crafted Taste<br>Served with Passion</h1>
+        <p>Private catering & exclusive dining experience</p>
+        <span class="instagram">@chef.private.dining</span>
+        <button onclick="openWhatsApp()">Pesan Sekarang</button>
+      </div>
+      
+  </div>
+
+<div class="chef-section">
+  <img src="chef.jpg" alt="Professional Chef">
+
+  <div class="chef-text">
+    <p>
+      Our catering is crafted by experienced and certified professionals who prioritize quality, hygiene, and consistency.
+      Every dish is prepared with care using selected ingredients, ensuring both taste and safety.
+      <br><br>
+      Whether for private gatherings, corporate events, or intimate celebrations, our service is tailored to your specific needs.
+    </p>
+
+    <a href="#contact" class="chat-btn">Chat with us</a>
+  </div>
+</div>
+
+
+  <div>
+    <div class="exp-gallery-intro">
+      <div class="prodbanner">
+        <h1>Crafted Experience</h1>
+        <div class="clor">.</div>
+      </div>
+        <p>Private Dining Catering telah dipercaya oleh banyak perusahaan-perusahaan bergengsi serta bertaraf internasional. Kami dipercaya karena selalu menyajikan makanan dengan rasa yang fantastis, tampilan yang berbeda, serta pelayanan yang ramah.</p>
+      <br><br>
+      <div class="exp-slider">
+        <div class="exp-viewport">
+          <div class="exp-track" id="expTrack"></div>
+        </div>
+                <button class="slider-btn left" id="prevBtn">&#10094;</button>
+
+        <button class="slider-btn right" id="nextBtn">&#10095;</button>
+      </div>
+
+    </div>
+  </div>
+  
+
+  <div class="menu" id="menu">  
+    <div class="prodbanner">
+      <h1>Our Menu</h1>
+    </div>
+    <div id="products" onclick="openWhatsApp()">
+        
+    </div>
+
+    
+  </div>
+
+  <footer class="contact-section" id="contact">
+    <div class="contact-container">
+
+      <!-- LEFT : BRAND & CERTIFICATION -->
+      <div class="contact-brand">
+        <img src="halal.png" alt="Halal Certified" class="halal-logo">
+        <h2>Private Dining Catering</h2>
+        <p>
+          Private catering & exclusive dining experience crafted with care,
+          professionalism, and attention to detail.
+        </p>
+      </div>
+
+      <!-- CENTER : CONTACT INFO -->
+      <div class="contact-info">
+        <h3>Contact Us</h3>
+
+        <p><strong>Address</strong><br>
+        Jl. Contoh Alamat No. 123<br>
+        Jakarta, Indonesia</p>
+
+        <a href="https://wa.me/6281383483871" target="_blank">
+        +62 813-8348-3871
+        </a>
+        </p>
+
+        <p><strong>Email</strong><br>
+        hello@privatecatering.com</p>
+      </div>
+
+      <!-- RIGHT : SOCIAL -->
+      <div class="contact-social">
+        <h3>Connect</h3>
+
+        <a href="https://instagram.com/chef.private.dining" target="_blank">
+          Instagram<br>
+          <span>@chef.private.dining</span>
+        </a>
+      </div>
+
+    </div>
+
+    <!-- BOTTOM BAR -->
+    <div class="footer-bottom">
+      <div class="footer-nav">
+        <a href="about.html">About Us</a>
+        <a href="#menu">Our Menu</a>
+        <a href="#" id="contactBtnFooter">Contact</a>
+      </div>
+
+      <p>© 2026 Private Catering. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="contact-popup" id="contactPopup">
+  <div class="contact-popup-content">
+    <span class="close-popup" id="closePopup">&times;</span>
+
+    <h3>Contact Us</h3>
+    <p><strong>Phone / WhatsApp</strong><br>
+    <a href="https://wa.me/6281383483871" target="_blank">
+      +62 813-8348-3871
+    </a>
+    </p>
+
+    <p>Instagram<br>@chef.private.dining</p>
+  </div>
+</div>
+
+
+  <script src="code.js"></script>
+</body>
+</html>
+
+
+
